@@ -1,0 +1,370 @@
+[00:00:25.604] Server  LOG     ✓ Ready in 20.1s
+[00:00:28.628] Server  LOG     ○ Compiling / ...
+[00:00:47.419] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:55.271] Server  LOG     ○ Compiling /projects ...
+[00:01:04.253] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:05:44.001] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:46.702] Server  LOG     ✓ Compiled in 46s
+[00:07:04.333] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:14:06.079] Server  LOG     ✓ Compiled in 6.1s
+[00:14:06.723] Browser ERROR   uncaughtError: ReferenceError: ServiceCard is not defined
+[00:15:12.456] Server  LOG     ✓ Compiled in 305ms
+[00:15:12.461] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:15:18.157] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:11.783] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:19:41.098] Server  LOG     ✓ Compiled in 2.2s
+[00:20:07.615] Server  LOG     ✓ Finished filesystem cache database compaction in 23.4s
+[00:20:34.785] Server  LOG     ✓ Compiled in 400ms
+[00:41:34.749] Server  LOG     ✓ Compiled in 3.6s
+[00:44:37.700] Server  LOG     ✓ Compiled in 11.8s
+[00:46:25.387] Server  LOG     ✓ Compiled in 657ms
+[00:47:16.032] Server  LOG     ○ Compiling /contact ...
+[00:48:02.710] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:56:18.324] Server  LOG     ✓ Compiled in 267ms
+[00:57:17.774] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:57:18.161] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+      <RedirectBoundary>
+        <RedirectErrorBoundary router={{...}}>
+          <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+            <SegmentViewNode type="page" pagePath="page.tsx">
+              <SegmentTrieNode>
+              <ClientPageRoot Component={function HomePage} serverProvidedParams={{...}}>
+                <HomePage params={Promise} searchParams={Promise}>
+                  <div className="bg-white">
+                    <section>
+                    <section>
+                    <section className="py-24 bg-w...">
+                      <div className="absolute i...">
+                        <motion.div className="absolute w..." initial={{x:"19.5722...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(19.572270305190752%) translateY(60.91068269964474%)"
+-                             transform: "translateX(64.16%) translateY(87.9585%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"41.7062...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(41.70620990712079%) translateY(51.609010163808165%)"
+-                             transform: "translateX(57.3122%) translateY(91.0446%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"25.0361...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(25.03611344347606%) translateY(5.61141407264909%)"
+-                             transform: "translateX(75.3657%) translateY(3.74525%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"61.4930...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(61.493067424593896%) translateY(44.336806785109026%)"
+-                             transform: "translateX(13.562%) translateY(42.2696%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"94.3423...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(94.34233169681242%) translateY(25.369746475682152%)"
+-                             transform: "translateX(23.5968%) translateY(29.5548%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"78.8952...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(78.89528545724116%) translateY(68.36720163915184%)"
+-                             transform: "translateX(93.1044%) translateY(62.6518%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"88.7317...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(88.73175083816%) translateY(82.0616215058992%)"
+-                             transform: "translateX(72.785%) translateY(58.4519%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"36.6031...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(36.60313691201159%) translateY(3.1113055639543252%)"
+-                             transform: "translateX(72.5721%) translateY(32.3599%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"6.27061...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(6.270614396002938%) translateY(25.479339942145064%)"
+-                             transform: "translateX(35.5799%) translateY(88.2594%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"95.4450...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(95.44504590771717%) translateY(56.497422089323294%)"
+-                             transform: "translateX(51.7416%) translateY(96.802%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"13.5984...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(13.598479848590506%) translateY(37.7832622843496%)"
+-                             transform: "translateX(72.5386%) translateY(17.1414%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"25.1454...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(25.145443813430767%) translateY(43.723616724305%)"
+-                             transform: "translateX(12.1795%) translateY(21.6013%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"22.3318...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(22.3318518672058%) translateY(51.84686178256057%)"
+-                             transform: "translateX(20.672%) translateY(55.9839%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"93.4477...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(93.44778868218422%) translateY(87.37652275241396%)"
+-                             transform: "translateX(0.511245%) translateY(37.5901%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"14.8935...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-2 h-2 bg-purple-400 rounded-full opacity-40"
+                            style={{
++                             transform: "translateX(14.893570226213193%) translateY(80.31655575112725%)"
+-                             transform: "translateX(62.2783%) translateY(91.2777%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"16.4369...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-1.5 h-1.5 bg-blue-400 rounded-full opacity-30"
+                            style={{
++                             transform: "translateX(16.436914362054555%) translateY(29.07313122709373%)"
+-                             transform: "translateX(78.6541%) translateY(73.0003%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"71.4397...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-1.5 h-1.5 bg-blue-400 rounded-full opacity-30"
+                            style={{
++                             transform: "translateX(71.4397603846725%) translateY(41.41136708729025%)"
+-                             transform: "translateX(69.2006%) translateY(97.818%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"33.9345...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-1.5 h-1.5 bg-blue-400 rounded-full opacity-30"
+                            style={{
++                             transform: "translateX(33.93454416263542%) translateY(31.508756270842355%)"
+-                             transform: "translateX(56.6108%) translateY(39.1739%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"65.6303...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-1.5 h-1.5 bg-blue-400 rounded-full opacity-30"
+                            style={{
++                             transform: "translateX(65.6303351756868%) translateY(97.61716606409722%)"
+-                             transform: "translateX(47.9565%) translateY(19.1179%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"44.4265...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-1.5 h-1.5 bg-blue-400 rounded-full opacity-30"
+                            style={{
++                             transform: "translateX(44.42654315407035%) translateY(38.430181453998145%)"
+-                             transform: "translateX(74.2766%) translateY(65.5255%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"98.4683...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-1.5 h-1.5 bg-blue-400 rounded-full opacity-30"
+                            style={{
++                             transform: "translateX(98.46838611437552%) translateY(9.603713732911679%)"
+-                             transform: "translateX(0.716461%) translateY(21.6205%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"96.6650...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-1.5 h-1.5 bg-blue-400 rounded-full opacity-30"
+                            style={{
++                             transform: "translateX(96.66506737385066%) translateY(98.05908784571402%)"
+-                             transform: "translateX(58.351%) translateY(69.2594%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"34.7451...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-1.5 h-1.5 bg-blue-400 rounded-full opacity-30"
+                            style={{
++                             transform: "translateX(34.745139850917596%) translateY(18.73695541607511%)"
+-                             transform: "translateX(80.2245%) translateY(55.9594%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"45.5044...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-1.5 h-1.5 bg-blue-400 rounded-full opacity-30"
+                            style={{
++                             transform: "translateX(45.504403940375795%) translateY(27.70984792518396%)"
+-                             transform: "translateX(30.261%) translateY(8.01276%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                        <motion.div className="absolute w..." initial={{x:"53.3770...", ...}} animate={{x:[...],y:[...]}} ...>
+                          <div
+                            className="absolute w-1.5 h-1.5 bg-blue-400 rounded-full opacity-30"
+                            style={{
++                             transform: "translateX(53.377095787685846%) translateY(47.04851076743738%)"
+-                             transform: "translateX(55.3384%) translateY(39.3579%)"
+                            }}
+                            ref={function useMotionRef.useCallback}
+                          >
+                      ...
+                    ...
+            ...
+          ...
+
+[00:58:25.906] Server  LOG     ✓ Compiled in 243ms
+[00:58:32.710] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:58:55.295] Server  LOG     ✓ Finished filesystem cache database compaction in 25.4s
+[00:58:55.429] Server  LOG     ✓ Finished writing to filesystem cache in 20.7s
+[00:59:58.305] Server  LOG     ✓ Compiled in 182ms
+[01:00:27.427] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:02:07.446] Server  LOG     ✓ Compiled in 1024ms
+[01:02:25.413] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:04:41.265] Server  LOG     ✓ Compiled in 14.1s
+[01:04:42.032] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[32:57:36.367] Server  LOG     ✓ Compiled in 299ms
+[32:58:34.886] Server  LOG     ✓ Compiled in 491ms
+[32:59:17.930] Server  LOG     ○ Compiling /about ...
+[32:59:22.158] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[33:00:32.410] Server  LOG     ✓ Compiled in 11.1s
+[33:01:15.215] Server  LOG     ✓ Compiled in 1256ms
+[33:03:21.077] Server  LOG     ✓ Compiled in 251ms
+[33:03:29.134] Server  LOG     ✓ Compiled in 267ms
+[33:03:37.453] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[33:06:31.890] Server  LOG     ○ Compiling /about ...
+[33:07:33.984] Server  LOG     ✓ Compiled in 822ms
+[33:07:41.323] Server  LOG     ✓ Compiled in 49ms
+[33:08:01.820] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[33:24:22.452] Server  LOG     ✓ Compiled in 12s
+[33:27:42.883] Server  LOG     ✓ Compiled in 108ms
+[33:29:07.401] Server  LOG     ✓ Compiled in 1044ms
+[33:30:54.595] Server  LOG     ✓ Compiled in 343ms
+[33:34:09.058] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[33:34:32.634] Server  LOG     ✓ Compiled in 72ms
+[33:38:29.164] Server  LOG     ✓ Compiled in 16.6s
+[33:38:29.708] Browser ERROR   ./app/contact/page.tsx:332:22
+Parsing ecmascript source code failed
+  330 |   <a href="https://norsumediagroup.com/embed-google-map-website-free" target="_blank" rel="noopener noreferrer" class="gme-generated-link">Embed Map on Website for Free</a>
+  331 |   <style>
+> 332 |    .mapouter{position:relative;text-align:right;} .gmap_canvas{overflow:hidden;background:none!important;} .gmap_canvas iframe{width:100%;height:100%;} .mapouter a{display:block;font-size:0.85em;text-align:center;padding:5px 0;color:#6c757d;text-decoration:none;} .gme-generated-link{display:none!important;}
+      |                      ^
+  333 |   </style>
+  334 | </div>
+  335 |           </motion.div>
+
+Expected '</', got ':'
+
+Import traces:
+  Client Component Browser:
+    ./app/contact/page.tsx [Client Component Browser]
+    ./app/contact/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/contact/page.tsx [Client Component SSR]
+    ./app/contact/page.tsx [Server Component]
+[33:41:05.488] Server  LOG     ✓ Compiled in 1655ms
+[33:41:25.474] Server  LOG     ✓ Finished filesystem cache database compaction in 2.8min
+[33:41:27.386] Server  LOG     ✓ Finished writing to filesystem cache in 18.7s
+[33:41:47.992] Server  LOG     ✓ Compiled in 297ms
+[33:42:06.421] Server  LOG     ○ Compiling /projects ...
+[33:42:10.582] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[33:51:22.659] Server  LOG     ✓ Compiled in 1681ms
+[33:51:39.804] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[33:54:32.535] Server  LOG     ✓ Compiled in 23.6s
+[33:54:33.096] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[33:54:35.880] Server  LOG     ○ Compiling /_not-found/page ...
+[33:56:11.516] Server  LOG     ✓ Finished writing to filesystem cache in 41s
+[33:56:38.954] Server  LOG     ✓ Finished filesystem cache database compaction in 27.4s
+[34:37:32.911] Server  LOG     ✓ Compiled in 12.7s
+[34:40:12.135] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[34:41:48.201] Server  LOG     ✓ Compiled in 1353ms
+[35:10:12.823] Server  LOG     ✓ Finished writing to filesystem cache in 10.8s
+[35:12:03.190] Server  LOG     ✓ Compiled in 130.3s
+[35:12:04.615] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[35:12:26.108] Server  LOG     ✓ Finished writing to filesystem cache in 27.5s
+[35:13:59.098] Server  LOG     ✓ Compiled in 995ms
+[35:14:06.328] Server  LOG     ✓ Compiled in 305ms
+[36:00:41.163] Server  LOG     ✓ Compiled in 39.8s
+[36:01:00.972] Server  LOG     ✓ Finished writing to filesystem cache in 18.7s
+[36:03:32.669] Server  LOG     ✓ Compiled in 1798ms
+[36:03:39.101] Server  LOG     ✓ Compiled in 1846ms
+[36:03:51.967] Server  LOG     ✓ Compiled in 498ms
+[36:04:09.128] Server  LOG     ✓ Compiled in 4.1s
+[36:04:22.302] Server  LOG     ✓ Compiled in 468ms
+[36:05:15.823] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[36:06:54.202] Server  LOG     ✓ Compiled in 3.4s
+[37:51:50.004] Server  LOG     ✓ Finished writing to filesystem cache in 4.9min
+[37:57:20.314] Server  LOG     ✓ Finished writing to filesystem cache in 4.0min
+[37:57:36.004] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'F:\Maxdevops\maxdevops-website\app'
+[37:57:37.640] Server  ERROR   ⨯ "unhandledRejection:" Error: ENOENT: no such file or directory, scandir 'F:\Maxdevops\maxdevops-website\app'
+[37:57:37.875] Server  ERROR   ⨯ "unhandledRejection: " Error: ENOENT: no such file or directory, scandir 'F:\Maxdevops\maxdevops-website\app'
+[37:57:38.538] Server  LOG     ✓ Finished writing to filesystem cache in 2.1min
+[37:57:51.298] Server  LOG     ✓ Finished writing to filesystem cache in 30.2s
+[37:59:47.367] Server  LOG     ✓ Finished filesystem cache database compaction in 116s
+[37:59:48.424] Server  LOG     ✓ Finished writing to filesystem cache in 115s
